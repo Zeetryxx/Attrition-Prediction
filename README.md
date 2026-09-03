@@ -42,6 +42,6 @@ npm install
 npm run dev
 ```
 
-## 🎯 Purpose
+##  Purpose
 
 This project demonstrates how a trained machine learning model can be integrated into a real-world web application using a Python API and modern frontend technologies.
